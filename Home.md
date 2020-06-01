@@ -19,7 +19,7 @@ Vampirism, Spin and Hamon will most likely be added but they aren't a priority r
 
 # Code related
 ### Pull requests
-If you have an idea you think is worth sharing go ahead an clone the repository and add it yourself, if you make a new Stand and it is added to a release you will be fully credited in the ingame mod screen.
+If you have an idea you think is worth sharing go ahead and fork the repository and add it yourself, if you make a new Stand and it is added to a release you will be fully credited in the ingame mod screen.
 ### "x" code is bad!
 Agreed, a lot of the older code written (at the time of writing this, 1.6.2020.) 3 months ago is pretty bad and should most likely be changed, [create an issue](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/issues/new) with the [bad code] label if you see bad code.
 ### What do you use for development?
