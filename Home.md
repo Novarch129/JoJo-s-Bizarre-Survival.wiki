@@ -1,0 +1,26 @@
+Welcome to the JoJo's Bizarre Survival wiki!
+
+# Stands
+### What Stands will be added?
+All of them, hopefully. If it's requested enough I'll make a list of Stands that I **CAN'T** add.
+### What Stands are being worked on right now?
+All Stands being worked on are listed in the [README.md](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/README.md), for more detail refer to the ["Add Stands" project](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/projects/1).
+### Will "x" be added?
+Most likely, most Stands can be added in some way.
+### I'm not happy with how you implemented "x", change it!
+There are two cases here:
+1. You're not happy that the Stand isn't **exactly** like the original, it most likely can't be.
+2. The Stand is badly designed and I'll most likely agree with you.
+
+Unless you have a suggestion for **how** I should change it, don't bother asking.
+
+# Vampirism, Spin and Hamon
+Vampirism, Spin and Hamon will most likely be added but they aren't a priority right now, Spin is questionable at best.
+
+# Code related
+### Pull requests
+If you have an idea you think is worth sharing go ahead an clone the repository and add it yourself, if you make a new Stand and it is added to a release you will be fully credited in the ingame mod screen.
+### "x" code is bad!
+Agreed, a lot of the older code written (at the time of writing this, 1.6.2020.) 3 months ago is pretty bad and should most likely be changed, [create an issue](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/issues/new) with the [bad code] label if you see bad code.
+### What do you use for development?
+I use IntelliJ IDEA for code and Blockbench for my models, after making the model texture in Blockbench I add noise in Photoshop.
