@@ -4,6 +4,8 @@
 King Crimson has the ability to **"skip 10 seconds of time"**, ingame this is portrayed as faithfully as possible using a combination of potion effects and rendering.
 ### Time skip
 Impairs the user's vision and prevents them from breaking blocks, building and attacking entities, but also makes the user invincible to oncoming damage and makes mobs ignore him.
+### Punches
+As in the show, King Crimson's punches are devastating, dealing massive damage to anyone who dares oppose them.
 ## Effects
 King Crimson has 2 main effects, the **Crimson effect** and the **Crimson user effect**, they differ in a very simple way, the Crimson effect is added to victims of King Crimson while the Crimson user effect is added to his user.
 ### Crimson effect
@@ -15,8 +17,6 @@ The Crimson effect has **3 main effects** on entities,
 The Crimson user effect has **2 main effects** on the player,
 1. It decreases their attack damage so low that they can't attack entities, not allowing them to interfere with skipped time.
 2. Increases **fog density** preventing the rendering of objects that aren't **glowing**, mirroring the world disappearing in the anime.
-### Punches
-As in the show, King Crimson's punches are devastating, dealing massive damage to anyone who dares oppose them.
 ## Epitaph
 As much as I love Epitaph, I haven't figured out a way to implement him yet, he'll definitely be ready before release.
 # D4C - Dirty Deeds Done Dirt Cheap
@@ -80,6 +80,14 @@ Weather Report is able to utilize **the deadliest poison in proximity to every c
 Yet to be added, will most likely turn mobs into bees.
 ### Punches
 Weather Report's punches aren't very damaging, but they apply a high level of the **Oxygen poisoning effect** to the entity that it hits.
+## Effects
+### Oxygen poisoning
+The Oxygen poisoning effect can quickly kill even the strongest of entities, it has 3 effects on entities,
+1. It decreases their movement speed, much like slowness.
+2. It impedes their vision, like the **Crimson effect**.
+3. It damages them.
+Oxygen poisoning's damage depends on a couple of factors, the exact formula can be found below,
+`(entityLivingBaseIn.getMaxHealth() / entityLivingBaseIn.getHealth() - 0.4f) * (amplifier / 5.0f)`
 # Killer Queen
 ![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/killer_queen.png)
 ## Abilities
