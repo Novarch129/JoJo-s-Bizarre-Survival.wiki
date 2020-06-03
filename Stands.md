@@ -56,3 +56,39 @@ Gold Experience Requiem's ultimate ability is to **revert any and all actions ba
 A part of "return to zero", **prevents GER's enemies from reaching the truth behind their death**, portrayed ingame by having Creepers spawned infinitely on any player that dares attack GER or it's user.
 ### Punches
 GER's punches are the strongest in the mod, being the only attack that can kill **Sheer Heart Attack**, they can even break bedrock!
+# Aerosmith
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/aerosmith.png)
+## Abilities
+Aerosmith is a fast, remote controlled Stand of minuscule power.
+### Remote control
+Upon Aerosmith being summoned the camera will start following him. Normal movement controls apply to this mode.
+### Carbon dioxide radar
+Aerosmith possess a radar that can detect the presence of carbon dioxide (CO2). This allows him to track entities that breath, undead entities do not breath.
+### Bomb
+Aerosmith can shoot a block of primed TNT towards his target. The explosion is unaltered from a regular TNT explosion. This ability has a small cooldown.
+### Bullets
+Aerosmith's bullets deal minuscule damage, but they can set objects on fire and instantly detonate TNT.
+# Weather Report
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/weather_report.png)
+## Abilities
+Weather Report is a mid-ranged, ability focused Stand relying on accumulating damage rather than strong attacks.
+### Weather manipulation
+Weather Report is able to manipulate weather around itself. This ability is instantaneous and can switch between **the 3 weather options** in Minecraft.
+### Oxygen poisoning
+Weather Report is able to utilize **the deadliest poison in proximity to every creature, oxygen**. Oxygen poisoning applies the **Oxygen poisoning effect** to entities. The effect is applied to all entities within 10 blocks of Weather Report, but is more potent from a direct hit.
+### Heavy weather
+Yet to be added, will most likely turn mobs into bees.
+### Punches
+Weather Report's punches aren't very damaging, but they apply a high level of the **Oxygen poisoning effect** to the entity that it hits.
+# Killer Queen
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/killer_queen.png)
+## Abilities
+Killer Queen is a fairly slow, ability focused Stand with little punching power.
+### First bomb
+Killer Queen's first bomb allows it **to make entities "explode"**, the entity must first be touched by Killer Queen for this ability to work. For balancing reasons, it **does not** instantly kill players, but severely damages them.
+### Second bomb - Sheer Heart Attack
+Sheer Heart Attack acts as a "second stand" for Killer Queen. **It follows Killer Queen's current target mercilessly until it kills them**. Sheer Heart Attack **is indestructible** and cannot be called by normal means, it's explosion is **3 times bigger** than that of a Creeper, increasing to **100 times as strong** if it's struck by lightning. It's explosion is enough to kill a player with diamond armor, with protection IV and a shield. In my opinion, it's Killer Queen's strongest bomb.
+### Third bomb - Bites the Dust
+Not implemented yet, will most likely rewind time one day and teleport the user to their bed.
+### Punches
+Killer Queen's punches are laughably week, their only real purpose is to turn entities into "bombs".
