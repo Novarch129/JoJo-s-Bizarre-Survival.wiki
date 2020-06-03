@@ -7,3 +7,9 @@
 [Made in Heaven](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#made-in-heaven)
 
 [Gold Experience Requiem](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#gold-experience-requiem)
+
+[Aerosmith](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#aerosmith)
+
+[Weather Report](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#weather-report)
+
+[Killer Queen](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#killer-queen)
