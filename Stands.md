@@ -31,7 +31,7 @@ D4C's punches are potent, but nowhere near some of the other Stands in the mod, 
 ## Abilities
 ### Life giver
 Gold Experience possesses the ability to **give life to non-living objects**, this ability allows the user to turn blocks into creatures and heal entities by making new body parts for them. When a living creature is hit by Gold Experience, **their consciousness goes berserk** making their mind go faster then their body, ingame this is portrayed with a variety of negative effects.
-## Punches
+### Punches
 Gold Experience's punches are fairly strong given their life giver ability, but lack in actual destructive power portrayed with a **C rating** in the anime.
 # Made in Heaven
 ![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/made_in_heaven.png)
@@ -45,6 +45,7 @@ Made in Heaven's possesses punches faster than those of any other Stand, allowin
 # Gold Experience Requiem
 ![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/gold_experience_requiem.png)
 ## Abilities
+Gold Experience Requiem is undoubtedly **the strongest Stand** boasting some of the strongest abilities ever seen in a Stand. 
 ### Return to zero
 Gold Experience Requiem's ultimate ability is to **revert any and all actions back to _zero_**, preventing them from becoming "real". Ingame this manifests in many forms, most notably:
 1. Reverting the damage of attacks to 0.
@@ -52,6 +53,6 @@ Gold Experience Requiem's ultimate ability is to **revert any and all actions ba
 3. Nullifying all potion effects the user gets, even positive ones.
 4. Allowing the user to be immune to the effects of many Stands abilities, in some cases reflecting them at the Stand's user.
 ### Death loop
-A part of **"return to zero"**, **prevents GER's enemies from reaching the truth behind their death**, portrayed ingame by having Creepers spawned infinitely on any player that dares attack GER or it's user.
+A part of "return to zero", **prevents GER's enemies from reaching the truth behind their death**, portrayed ingame by having Creepers spawned infinitely on any player that dares attack GER or it's user.
 ### Punches
-GER's punches are the strongest in the mod, being the only Stand that can kill **Sheer Heart Attack**, they can even break bedrock!
+GER's punches are the strongest in the mod, being the only attack that can kill **Sheer Heart Attack**, they can even break bedrock!
