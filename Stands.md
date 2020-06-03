@@ -1,0 +1,57 @@
+# King Crimson
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/king_crimson.png)
+## Abilities
+King Crimson has the ability to **"skip 10 seconds of time"**, ingame this is portrayed as faithfully as possible using a combination of potion effects and rendering.
+### Time skip
+Impairs the user's vision and prevents them from breaking blocks, building and attacking entities, but also makes the user invincible to oncoming damage and makes mobs ignore him.
+## Effects
+King Crimson has 2 main effects, the **Crimson effect** and the **Crimson user effect**, they differ in a very simple way, the Crimson effect is added to victims of King Crimson while the Crimson user effect is added to his user.
+### Crimson effect
+The Crimson effect has **3 main effects** on entities,
+1. It decreases the entities movement speed, allowing King Crimson to more easily predict their movements.
+2. It increases **the fog density** to an absurdly high value, stopping rendering of objects, essentially rendering the entity blind.
+3. It makes the entity glow like it has the glowing effect.
+### Crimson user effect
+The Crimson user effect has **2 main effects** on the player,
+1. It decreases their attack damage so low that they can't attack entities, not allowing them to interfere with skipped time.
+2. Increases **fog density** preventing the rendering of objects that aren't **glowing**, mirroring the world disappearing in the anime.
+### Punches
+As in the show, King Crimson's punches are devastating, dealing massive damage to anyone who dares oppose them.
+## Epitaph
+As much as I love Epitaph, I haven't figured out a way to implement him yet, he'll definitely be ready before release.
+# D4C - Dirty Deeds Done Dirt Cheap
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/d4c.png)
+## Abilities
+### Dimension hop
+Brings D4C's user **into a parallel world** that mirrors the dimension it's used in. This ability can also send entities and players within 2 blocks of D4C into these "alternate worlds". To use this ability D4C's user must be between two blocks. 
+### Punches
+D4C's punches are potent, but nowhere near some of the other Stands in the mod, just like in the manga.
+# Gold Experience
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/gold_experience.png)
+## Abilities
+### Life giver
+Gold Experience possesses the ability to **give life to non-living objects**, this ability allows the user to turn blocks into creatures and heal entities by making new body parts for them. When a living creature is hit by Gold Experience, **their consciousness goes berserk** making their mind go faster then their body, ingame this is portrayed with a variety of negative effects.
+## Punches
+Gold Experience's punches are fairly strong given their life giver ability, but lack in actual destructive power portrayed with a **C rating** in the anime.
+# Made in Heaven
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/made_in_heaven.png)
+## Abilities
+### Time acceleration
+Made in Heaven possesses the ability to **accelerate the passage of time** for non living creatures making days go by in an instant. Made in Heaven's user is able to harness this ability for themselves and travel and ludicrous speeds that may look like teleportation to normal entities.
+### Singularity point
+After **4 minutes** of using Made in Heaven's ability you will arrive at the **singularity point**, resetting the universe as we know it. This ability "resets" the world to how it was when it was first created and destroys every player's items.
+### Punches
+Made in Heaven's possesses punches faster than those of any other Stand, allowing it easily destroy any and all that get in it's way.
+# Gold Experience Requiem
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/gold_experience_requiem.png)
+## Abilities
+### Return to zero
+Gold Experience Requiem's ultimate ability is to **revert any and all actions back to _zero_**, preventing them from becoming "real". Ingame this manifests in many forms, most notably:
+1. Reverting the damage of attacks to 0.
+2. Reverting the user's position to 0 if they fall into the void.
+3. Nullifying all potion effects the user gets, even positive ones.
+4. Allowing the user to be immune to the effects of many Stands abilities, in some cases reflecting them at the Stand's user.
+### Death loop
+A part of **"return to zero"**, **prevents GER's enemies from reaching the truth behind their death**, portrayed ingame by having Creeper's spawned infinitely on any player that dares attack GER or it's user.
+### Punches
+GER's punches are the strongest in the mod, being the only Stand that can kill **Sheer Heart Attack**, they can even break bedrock!
