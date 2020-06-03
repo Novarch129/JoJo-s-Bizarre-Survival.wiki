@@ -23,4 +23,4 @@ If you have an idea you think is worth sharing go ahead and fork the repository 
 ### "x" code is bad!
 Agreed, a lot of the older code written (at the time of writing this, 1.6.2020.) 3 months ago is pretty bad and should most likely be changed, [create an issue](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/issues/new) with the [bad code] label if you see bad code.
 ### What do you use for development?
-I use IntelliJ IDEA for code and Blockbench for my models, after making the model texture in Blockbench I add noise in Photoshop.
+I use IntelliJ IDEA for code and Blockbench for my models, after making the model texture in Blockbench I add noise in Photoshop. I also use [this site](https://www.models-resource.com/mobile/jojosbizarreadventurediamondrecords/) for model references, they're really good.
