@@ -52,6 +52,6 @@ Gold Experience Requiem's ultimate ability is to **revert any and all actions ba
 3. Nullifying all potion effects the user gets, even positive ones.
 4. Allowing the user to be immune to the effects of many Stands abilities, in some cases reflecting them at the Stand's user.
 ### Death loop
-A part of **"return to zero"**, **prevents GER's enemies from reaching the truth behind their death**, portrayed ingame by having Creeper's spawned infinitely on any player that dares attack GER or it's user.
+A part of **"return to zero"**, **prevents GER's enemies from reaching the truth behind their death**, portrayed ingame by having Creepers spawned infinitely on any player that dares attack GER or it's user.
 ### Punches
 GER's punches are the strongest in the mod, being the only Stand that can kill **Sheer Heart Attack**, they can even break bedrock!
