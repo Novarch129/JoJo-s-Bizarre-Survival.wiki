@@ -100,3 +100,11 @@ Sheer Heart Attack acts as a "second stand" for Killer Queen. **It follows Kille
 Not implemented yet, will most likely rewind time one day and teleport the user to their bed.
 ### Punches
 Killer Queen's punches are laughably week, their only real purpose is to turn entities into "bombs".
+# Crazy Diamond
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/crazy_diamond.png)
+## Abilities
+Crazy Diamond is a close range power type Stand, excelling in close range, but lacking in ranged attacks.
+### Restoration
+Crazy Diamond garners the unique ability to **restore objects to a previous state**. This ability allows him to heal entities and restore broken blocks. This ability has a chance to fail and restore things incorrectly.
+### Punches
+Crazy Diamond's punches are very strong, rivaling those of Star Platinum. In the anime this is portrayed with an **A rank**.
