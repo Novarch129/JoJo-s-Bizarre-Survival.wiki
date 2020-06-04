@@ -13,3 +13,5 @@
 [Weather Report](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#weather-report)
 
 [Killer Queen](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#killer-queen)
+
+[Crazy Diamond](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#crazy-diamond)
