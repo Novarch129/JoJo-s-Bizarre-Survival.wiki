@@ -108,3 +108,14 @@ Crazy Diamond is a close range power type Stand, excelling in close range, but l
 Crazy Diamond garners the unique ability to **restore objects to a previous state**. This ability allows him to heal entities and restore broken blocks. This ability has a chance to fail and restore things incorrectly.
 ### Punches
 Crazy Diamond's punches are very strong, rivaling those of Star Platinum. In the anime this is portrayed with an **A rank**.
+# Purple Haze
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/purple_haze.png)
+## Abilities
+Purple Haze is very powerful Stand, capable of killing most creatures with ease.
+### Killer virus
+Purple Haze possesses capsules containing a **killer virus** on it's fists. This virus rapidly destroys any living creature it comes in contact with and easily spreads.
+### Punches
+Purple Haze's punches are a force to be reckoned with. Odds are, if you're hit, you're **dead**.
+## Effects
+### Haze effect
+The Haze effect damages entities rapidly, killing most entities in a few seconds. The exact formula it uses for damage is `(entityLivingBaseIn.getMaxHealth() / entityLivingBaseIn.getHealth()) * 1.25f`.
