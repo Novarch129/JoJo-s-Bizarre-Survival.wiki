@@ -15,3 +15,5 @@
 [Killer Queen](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#killer-queen)
 
 [Crazy Diamond](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#crazy-diamond)
+
+[Purple Haze](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#purple-haze)
