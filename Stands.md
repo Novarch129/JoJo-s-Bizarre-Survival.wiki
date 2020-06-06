@@ -113,7 +113,7 @@ Crazy Diamond's punches are very strong, rivaling those of Star Platinum. In the
 ## Abilities
 Purple Haze is very powerful Stand, capable of killing most creatures with ease.
 ### Killer virus
-Purple Haze possesses capsules containing a **killer virus** on it's fists. This virus rapidly destroys any living creature it comes in contact with and easily spreads.
+Purple Haze possesses capsules containing a **killer virus** on it's fists. This virus rapidly destroys any living creature it comes in contact with and easily spreads. Even it's user isn't immune to the virus.
 ### Punches
 Purple Haze's punches are a force to be reckoned with. Odds are, if you're hit, you're **dead**.
 ## Effects
