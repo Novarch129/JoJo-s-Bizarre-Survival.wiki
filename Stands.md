@@ -119,3 +119,9 @@ Purple Haze's punches are a force to be reckoned with. Odds are, if you're hit, 
 ## Effects
 ### Haze effect
 The Haze effect damages entities rapidly, killing most entities in a few seconds. The exact formula it uses for damage is `(entityLivingBaseIn.getMaxHealth() / entityLivingBaseIn.getHealth()) * 1.25f`.
+# The Emperor
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/the_emperor.png)
+## Abilities
+The Emperor is a mid-range, high power Stand that can kill most entities in one hit.
+### Gun
+The Emperor is simply a gun, it shoots bullets. The bullets deal massive damage to entities, killing Iron Golems in one hit. The Emperor's bullets are blazing fast, instantly reaching most targets.
