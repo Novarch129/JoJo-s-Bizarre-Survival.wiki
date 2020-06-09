@@ -19,3 +19,5 @@
 [Purple Haze](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#purple-haze)
 
 [The Emperor](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#the-emperor)
+
+[Whitesnake](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#whitesnake)
