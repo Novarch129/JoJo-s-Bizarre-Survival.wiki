@@ -40,6 +40,8 @@ Gold Experience's punches are fairly strong given their life giver ability, but 
 Made in Heaven possesses the ability to **accelerate the passage of time** for non living creatures making days go by in an instant. Made in Heaven's user is able to harness this ability for themselves and travel and ludicrous speeds that may look like teleportation to normal entities.
 ### Singularity point
 After **4 minutes** of using Made in Heaven's ability you will arrive at the **singularity point**, resetting the universe as we know it. This ability "resets" the world to how it was when it was first created and destroys every player's items.
+### Switch
+Made in Heaven users can freely switch to Whitesnake and and C-Moon depending on their needs, use the Stand that's best for the job!
 ### Punches
 Made in Heaven's possesses punches faster than those of any other Stand, allowing it easily destroy any and all that get in it's way.
 # Gold Experience Requiem
@@ -125,3 +127,11 @@ The Haze effect damages entities rapidly, killing most entities in a few seconds
 The Emperor is a mid-range, high power Stand that can kill most entities in one hit.
 ### Gun
 The Emperor is simply a gun, it shoots bullets. The bullets deal massive damage to entities, killing Iron Golems in one hit. The Emperor's bullets are blazing fast, instantly reaching most targets.
+# Whitesnake
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/whitesnake.png)
+## Abilities
+Whitesnake is a mid to high range Stand with average power and a strong abilty.
+### Disc creation
+Whitesnake possesses the ability **to take a "disc" from a person's mind**. This "disc" contains their Stand ability. This ability is only effective if the target has half of it's max health.
+### Punches
+Whitesnake's punches are very average, they're good at destroying blocks, but they're nothing compared to those of stronger Stands.
