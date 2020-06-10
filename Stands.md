@@ -135,3 +135,15 @@ Whitesnake is a mid to high range Stand with average power and a strong abilty.
 Whitesnake possesses the ability **to take a "disc" from a person's mind**. This "disc" contains their Stand ability. This ability is only effective if the target has half of it's max health.
 ### Punches
 Whitesnake's punches are very average, they're good at destroying blocks, but they're nothing compared to those of stronger Stands.
+# C-Moon
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/c-moon.png)
+## Abilities
+C-Moon is a fast, high power with unique abilities.
+### Gravity manipulation
+C-Moon possesses the ability to **manipulate gravity** for himself and others. This allows him to fly and flip entities upside down.
+### Time acceleration
+C-Moon possesses an early form of Made in Heaven's time acceleration, this effect happens rarely when C-Moon punches.
+### Switch
+C-Moon users can switch to using Whitesnake.
+### Punches
+C-Moon's punches are very strong, boasting above average speed and power they can easily take care of most mobs.
