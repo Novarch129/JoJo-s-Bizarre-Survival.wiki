@@ -138,7 +138,7 @@ Whitesnake's punches are very average, they're good at destroying blocks, but th
 # C-Moon
 ![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/c-moon.png)
 ## Abilities
-C-Moon is a fast, high power with unique abilities.
+C-Moon is a fast, high power Stand with unique abilities.
 ### Gravity manipulation
 C-Moon possesses the ability to **manipulate gravity** for himself and others. This allows him to fly and flip entities upside down.
 ### Time acceleration
