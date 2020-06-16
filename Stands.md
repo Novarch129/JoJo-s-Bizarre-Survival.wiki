@@ -147,3 +147,11 @@ C-Moon possesses an early form of Made in Heaven's time acceleration, this effec
 C-Moon users can switch to using Whitesnake.
 ### Punches
 C-Moon's punches are very strong, boasting above average speed and power they can easily take care of most mobs.
+# The World
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/the_world.png)
+## Abilities
+The World is a high power, low range Stand that excels at punching and has one of the strongest abilities of any Stand.
+### Time Stopping
+The World possesses the ability to **stop the passage of time** for all except it's user, freezing everything in place for up to 11 seconds.
+### Punches
+The World's punches are some of the strongest of any Stand, with their high speed and power they can kill most mobs in a few hits.
