@@ -24,4 +24,4 @@
 
 [C-Moon](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#c-moon)
 
-[The World](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#c-the-world)
+[The World](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#the-world)
