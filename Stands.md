@@ -152,6 +152,14 @@ C-Moon's punches are very strong, boasting above average speed and power they ca
 ## Abilities
 The World is a high power, low range Stand that excels at punching and has one of the strongest abilities of any Stand.
 ### Time Stopping
-The World possesses the ability to **stop the passage of time** for all except it's user, freezing everything in place for up to 11 seconds.
+The World possesses the ability to **stop the passage of time** for all except it's user, freezing everything in place for up to **11 seconds**.
 ### Punches
 The World's punches are some of the strongest of any Stand, with their high speed and power they can kill most mobs in a few hits.
+# Star Platinum
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/star_platinum.png)
+## Abilities
+Star Platinum is a very high power, low range Stand with some of the strongest punches and abilities of any Stand.
+### Time Stopping
+Star Platinum possesses the ability to **stop the passage of time** for all except it's user, like **[The World](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands/the-world)**, unlike [The World](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands/the-world), Star Platinum can only stop time for a maximum of **5 seconds**.
+### Punches
+Star Platinum's punches are very strong, rivaling those of [The World](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands/the-world), their speed and power is enough to kill most entities with ease.
