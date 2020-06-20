@@ -171,3 +171,11 @@ Silver Chariot is a high power, high speed overall powerful Stand that excels at
 Silver Chariot possesses the ability to take off it's armor, lowering it's defense but also **doubling it's speed**.
 ### Sword
 Silver Chariot's sword deals formidable damage and knockback, and can kill even the toughest of mobs in a few swings, when Silver Chariot takes off it's armor it's sword's range is increased considerably.
+# Magician's Red
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/magicians_red.png)
+## Abilities
+Magician's Red is a powerful Stand that excels in mid-range combat.
+### Crossfire Hurricane
+Magician's Red possesses the ability to create a very hot flame called the **Crossfire Hurricane**, this flame is tinted purple unlike his other flames and explodes on impact of a hard surface.
+### Flames
+Magician's Red's normal flames, his **Crossfire Hurricane Special**, these flames are an orange-red color unlike the **Crossfire Hurricane**, they don't explode on impact but they light anything they touch on fire.
