@@ -163,3 +163,11 @@ Star Platinum is a very high power, low range Stand with some of the strongest p
 Star Platinum possesses the ability to **stop the passage of time** for all except it's user, like **[The World](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands/the-world)**, unlike [The World](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands/the-world), Star Platinum can only stop time for a maximum of **5 seconds**.
 ### Punches
 Star Platinum's punches are very strong, rivaling those of [The World](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands/the-world), their speed and power is enough to kill most entities with ease.
+# Silver Chariot
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/silver_chariot.png)
+## Abilities
+Silver Chariot is a high power, high speed overall powerful Stand that excels at close range combat.
+### Armor ON/OFF
+Silver Chariot possesses the ability to take off it's armor, lowering it's defense but also **doubling it's speed**.
+### Sword
+Silver Chariot's sword deals formidable damage and knockback, and can kill even the toughest of mobs in a few swings, when Silver Chariot takes off it's armor it's sword's range is increased considerably.
