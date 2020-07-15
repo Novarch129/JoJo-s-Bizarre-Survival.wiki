@@ -6,4 +6,4 @@ Finished most of if not all of the reworks to the the old code, really happy wit
 
 7.15.20:
 
-All I can say about today is, improved some `HashMaps` and God I hate modeling, I put a lot of work into the models, but I don't enjoy making them at all. I've started making The Hand's model, it'll most likely be finished tomorrow along with his sounds, Hierophant is next. Btw, I've seen some recommendations to make a Discord? You can vote on [this poll](https://www.strawpoll.me/20593836) if you want it, or if you're opposed to it.
+All I can say about today is, improved some `HashMaps` and God I hate modeling, I put a lot of work into the models, but I don't enjoy making them at all. I've started making The Hand's model, it'll most likely be finished tomorrow along with his sounds, Hierophant is next. Btw, I've seen some recommendations to make a Discord? You can vote on [this poll](https://www.strawpoll.me/20593836) if you want it, or if you're opposed to it. I'll monitor the votes every now and then
