@@ -10,4 +10,4 @@ All I can say about today is, improved some `HashMaps` and God I hate modeling, 
 
 7.19.20:
 
-Finally finished The Hand's model today, think it turned out nice. What you see now is my second draft of the model, the first one got lost in Blockbench's weird backup system. Hierophant Green will definitely be done faster than The Hand, expect him and the final Stands in the coming weeks.
+Finally finished The Hand's model today, think it turned out nice. What you see now is my second draft of the model, the first one got lost in Blockbench's weird backup system. Hierophant Green will definitely be done faster than The Hand, expect him and the final Stands in the coming weeks. Btw, Discord poll got a few votes, seems everyone wants one, I'll post it here and in the README when it's done.
