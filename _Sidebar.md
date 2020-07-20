@@ -31,3 +31,5 @@
 [Silver Chariot](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#silver-chariot)
 
 [Magician's Red](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#magicians-red)
+
+[The Hand](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#the-hand)
