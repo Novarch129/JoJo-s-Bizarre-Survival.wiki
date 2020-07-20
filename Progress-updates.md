@@ -11,3 +11,7 @@ All I can say about today is, improved some `HashMaps` and God I hate modeling, 
 7.19.20:
 
 Finally finished The Hand's model today, think it turned out nice. What you see now is my second draft of the model, the first one got lost in Blockbench's weird backup system. Hierophant Green will definitely be done faster than The Hand, expect him and the final Stands in the coming weeks. Btw, Discord poll got a few votes, seems everyone wants one, I'll post it here and in the README when it's done.
+
+7.20.20:
+
+Forgot to add The Hand's sounds yesterday, sorry about that, added them today. Starting work on Hierophant Green today, I think he'll have a tail whip attack, emerald splash and a possession ability, I'll think about it some more and start coding when I think the idea is ready. I've been working on the Discord, It'll be done in the next few days, link goes here and in the README when it's done.
