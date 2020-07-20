@@ -14,4 +14,4 @@ Finally finished The Hand's model today, think it turned out nice. What you see 
 
 7.20.20:
 
-Forgot to add The Hand's sounds yesterday, sorry about that, added them today. Starting work on Hierophant Green today, I think he'll have a tail whip attack, emerald splash and a possession ability, I'll think about it some more and start coding when I think the idea is ready. I've been working on the Discord, It'll be done in the next few days, link goes here and in the README when it's done.
+Forgot to add The Hand's sounds yesterday, sorry about that, added them today. Starting work on Hierophant Green today, I think he'll have a tail whip attack, emerald splash and a possession ability, I'll think about it some more and start coding when I think the idea is ready. I've been working on the Discord too, It'll be done in the next few days, link goes here and in the README when it's done.
