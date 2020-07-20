@@ -39,4 +39,5 @@ I will accept proposals for the structure Stand arrows are going to be found in.
 3. Include some redstone traps,
 4. Be mostly underground, with only the entrance above ground,
 5. And include 1 or 2 chests for the arrow to be located in.
+
 The structure should be sent as a **.nbt file**, created by using a **structure block**.
