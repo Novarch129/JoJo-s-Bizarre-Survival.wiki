@@ -179,3 +179,15 @@ Magician's Red is a powerful Stand that excels in mid-range combat.
 Magician's Red possesses the ability to create a very hot flame called the **Crossfire Hurricane**, this flame is tinted purple unlike his other flames and explodes on impact of a hard surface.
 ### Flames
 Magician's Red's normal flames, his **Crossfire Hurricane Special**, these flames are an orange-red color unlike the **Crossfire Hurricane**, they don't explode on impact but they light anything they touch on fire.
+# The Hand
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/the_hand.png)
+## Abilities
+The Hand is a slightly slow, **very** high power Stand that has the potential to destroy anything in the right hands.
+### Scrape
+The Hand possess the ability to **scrape anything away from existence**, this ability is active in it's right hand and is very versatile.
+### Scrape pull
+The Hand can utilize it's scraping ability to scrape away the space between itself and an entity, pulling it towards him.
+### Scrape teleport
+The Hand can also use it's scraping to scrape away space in front of it's master, teleporting him forwards.
+### Punches
+The Hand's punches are either the strongest, or the weakest punches in-game depending on what hand The Hand uses, 50% of the time it's his left and the other 50% it's his right. The Hand's punches are remarkably strong, but are very slow and easy to dodge, thus they are usually paired with scrape pull.
