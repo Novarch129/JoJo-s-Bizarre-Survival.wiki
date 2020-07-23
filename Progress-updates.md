@@ -1,4 +1,4 @@
-Will be updated with progress updates when I feel like it (and yes the dates are in the European format),
+Will be updated with progress updates when I feel like it (and yes the dates are in the US format even though I'm European),
 
 7.13.20:
 
@@ -6,7 +6,7 @@ Finished most of if not all of the reworks to the the old code, really happy wit
 
 7.15.20:
 
-All I can say about today is, improved some `HashMaps` and God I hate modeling, I put a lot of work into the models, but I don't enjoy making them at all. I've started making The Hand's model, it'll most likely be finished tomorrow along with his sounds, Hierophant is next. Btw, I've seen some recommendations to make a Discord? You can vote on [this poll](https://www.strawpoll.me/20593836) if you want it, or if you're opposed to it. I'll monitor the votes every now and then
+All I can say about today is, improved some `HashMaps` and god I hate modeling, I put a lot of work into the models, but I don't enjoy making them at all. I've started making The Hand's model, it'll most likely be finished tomorrow along with his sounds, Hierophant is next. Btw, I've seen some recommendations to make a Discord? You can vote on [this poll](https://www.strawpoll.me/20593836) if you want it, or if you're opposed to it. I'll monitor the votes every now and then
 
 7.19.20:
 
@@ -15,3 +15,7 @@ Finally finished The Hand's model today, think it turned out nice. What you see 
 7.20.20:
 
 Forgot to add The Hand's sounds yesterday, sorry about that, added them today. Starting work on Hierophant Green today, I think he'll have a tail whip attack, emerald splash and a possession ability, I'll think about it some more and start coding when I think the idea is ready. I've been working on the Discord too, It'll be done in the next few days, link goes here and in the README when it's done.
+
+7.23.20:
+
+Hierophant's possession ability is pretty much done! The main functionality is finished, I just need to fix some rendering, I'll do that later today or tomorrow. I'm also thinking about adding a new variable to the Stand capability, I'll think about that and see if it's necessary. Also *probably* fixed a bug with The World and Star Platinum, god do I hate old code, `public static` variables, really? Damn my past self for writing spaghetti code. Also cut out about 60% of `CAerosmithMovePacket`, formerly `CAerosmithControlPacket`, the rename says it all, really. It used to be responsible for Aerosmith's bombs, attacks, rendering, rotation and movement, bombs got moved to `CSyncStandAbilitiesPacket` almost immediately, attacks were deferred to `CStandAttackPacket` as part of the Stand attack rewrite, rendering and rotation both got removed today, as they were useless. The Discord is almost done too, expect it this week or early next week. I think I'll try and update this page more consistently from now on, think it's gonna be cool to look back on and great for everyone following development, I'll probably post these in the Discord when it releases too. See you soon.
