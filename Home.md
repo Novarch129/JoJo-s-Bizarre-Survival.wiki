@@ -4,7 +4,7 @@ Welcome to the JoJo's Bizarre Survival wiki!
 ### What Stands will be added?
 All of them, hopefully. If it's requested enough I'll make a list of Stands that I **CAN'T** add.
 ### What Stands are being worked on right now?
-All Stands being worked on are listed in the [README.md](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/README.md), for more detail refer to the ["Add Stands" project](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/projects/1). All finished or nearly finished Stands are listed on the [Stands page](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands).
+All Stands being worked on are listed in the [README.md](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/README.md), for more detail refer to the ["Add Stands" project](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/projects/1). All finished or nearly finished Stands are listed on the [Stands page](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands). I also document my progress on the [progress updates](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Progress-updates) page if you're interested.
 ### Will "x" be added?
 Most likely, most Stands can be added in some way.
 ### I'm not happy with how you implemented "x", change it!
