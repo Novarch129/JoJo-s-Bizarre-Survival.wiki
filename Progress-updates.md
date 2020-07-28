@@ -22,7 +22,7 @@ Hierophant's possession ability is pretty much done! The main functionality is f
 
 7.25.20.
 
-Hierophant's possession ability is 100% done! All the rendering/AI issues have been resolved, he should be finished tommorow or early next week, depending on how much time I have for modeling. You can also see I've been preparing for 1.16, deprecating classes, addding TODO-s, I hope Forge 1.16 releases fully soon so I can port. I've also been looking at Fabric a bit, it looks really nice and lightweight, I'll think about a way to make a port possible, maybe if the mod is successful on Forge I can make a Patreon or something and have that as a goal? I'll think about it, all I can say right now is that Fabric looks amazing! See you in 2 days!
+Hierophant's possession ability is 100% done! All the rendering/AI issues have been resolved, he should be finished tommorow or early next week, depending on how much time I have for modeling. You can also see I've been preparing for 1.16, deprecating classes, addding TODO-s, I hope Forge 1.16 releases fully soon so I can port. I've also been looking at Fabric a bit, it looks really nice and lightweight, I'll think about a way to make a port possible, all I can say right now is that Fabric looks amazing! See you in 2 days!
 
 7.26.2020.
 
