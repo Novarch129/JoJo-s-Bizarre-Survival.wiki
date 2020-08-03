@@ -195,9 +195,9 @@ The Hand's punches are either the strongest, or the weakest punches in-game depe
 ![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/hierophant_green.png)
 ## Abilities
 Hierophant Green is a mid to close range Stand of above average power and speed, very effective against lower range Stands.
-# Possession
+### Possession
 Hierophant _possesses_ the ability to **possess any entity and take control of it's body**, this ability even works on other players! Beware that entities are not prevented from moving themselves during possession, so you will be in a constant struggle with the entity while using this ability.
-# Emerald splash
+### Emerald splash
 The Emerald splash is Hierophant's version of a rush attack, it's a fast, mid-range attack that deals above average damage, in-game it even renders as an emerald!
-# Tail whip
+### Tail whip
 Hierophant's primary attack is it's "tail" (it's more of a tentacle but whatever), it's a very high range attack with average damage, it's also the way Hierophant attaches itself to entities to possess them.
