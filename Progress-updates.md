@@ -20,10 +20,14 @@ Forgot to add The Hand's sounds yesterday, sorry about that, added them today. S
 
 Hierophant's possession ability is pretty much done! The main functionality is finished, I just need to fix some rendering, I'll do that later today or tomorrow. I'm also thinking about adding a new variable to the Stand capability, I'll think about that and see if it's necessary. Also *probably* fixed a bug with The World and Star Platinum, god do I hate old code, `public static` variables, really? Damn my past self for writing spaghetti code. Also cut out about 60% of `CAerosmithMovePacket`, formerly `CAerosmithControlPacket`, the rename says it all, really. It used to be responsible for Aerosmith's bombs, attacks, rendering, rotation and movement, bombs got moved to `CSyncStandAbilitiesPacket` almost immediately, attacks were deferred to `CStandAttackPacket` as part of the Stand attack rewrite, rendering and rotation both got removed today, as they were useless. The Discord is almost done too, expect it this week or early next week. I think I'll try and update this page more consistently from now on, think it's gonna be cool to look back on and great for everyone following development, I'll probably post these in the Discord when it releases too. See you soon.
 
-7.25.20.
+7.25.20:
 
 Hierophant's possession ability is 100% done! All the rendering/AI issues have been resolved, he should be finished tommorow or early next week, depending on how much time I have for modeling. You can also see I've been preparing for 1.16, deprecating classes, addding TODO-s, I hope Forge 1.16 releases fully soon so I can port. I've also been looking at Fabric a bit, it looks really nice and lightweight, I'll think about a way to make a port possible, all I can say right now is that Fabric looks amazing! See you in 2 days!
 
-7.26.2020.
+7.26.20:
 
 You know how I said "see you in two days"? Well I underestimated how much free time I would have today, you know what that means, Hierophant Green is done! He only took a week to make (opposed to The Hand, who took a whole month), but I'm still very happy with how he turned out, especially the Emerald Splash. Anyways, Green Day is next, he seems very simple to implement, maybe he'll be done in less then a week, I don't know for sure yet. I've also added Stand head rotations today, they currently match the player's, but can be modified, I had to realign the rotation points of all the models in Blockbench and export them again to make it work though, but I really like the feature. Well, that's all for today, see you when I start development on Green Day.
+
+8.3.20:
+
+Finally finished Green Day! He could've been finished a lot sooner, but I was really busy last week and didn't have any time to model. Next Stand will be announced tommorow, see you then.
