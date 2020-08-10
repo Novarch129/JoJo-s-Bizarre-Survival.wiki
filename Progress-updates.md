@@ -30,8 +30,8 @@ You know how I said "see you in two days"? Well I underestimated how much free t
 
 8.3.20:
 
-Finally finished Green Day! He could've been finished a lot sooner, but I was really busy last week and didn't have any time to model. Next Stand will be announced tommorow, see you then.
+Finally finished Green Day! He could've been finished a lot sooner, but I was really busy last week and didn't have any time to model. Next Stand will be announced tomorrow, see you then.
 
 8.9.20:
 
-Finished 20th Century Boy today! Overall, he was pretty easy to implement, and I'm pretty happy with how he turned out. I'm still struggling to find time for developement, though I might have some more time this week. As always, the next Stand will be announced tommorow, Discord might be done then too, signing off.
+Finished 20th Century Boy today! Overall, he was pretty easy to implement, and I'm pretty happy with how he turned out. I'm still struggling to find time for development, though I might have some more time this week. As always, the next Stand will be announced tomorrow, Discord might be done then too, signing off.
