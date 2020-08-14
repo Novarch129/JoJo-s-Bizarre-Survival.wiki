@@ -35,3 +35,7 @@ Finally finished Green Day! He could've been finished a lot sooner, but I was re
 8.9.20:
 
 Finished 20th Century Boy today! Overall, he was pretty easy to implement, and I'm pretty happy with how he turned out. I'm still struggling to find time for development, though I might have some more time this week. As always, the next Stand will be announced tomorrow, Discord might be done then too, signing off.
+
+8.14.20:
+
+Finally finished The Grateful Dead! I'm very happy with how he's turned out, the amazing model is courtesy of Joe B.. This week I've been doing *a lot* of suggestions, and I think they were all necessary improvements to the mod. We're getting closer and closer to release every day, there are only 4 Stands left until release. I also have to implement the desert structure, which is also courtesy of Joe. Anyways, next up, Sticky Fingers! I'm thinking he'll let you zip into the floor and move through it for a short amount of time, maybe he could also let you hide inside of mobs? I'll look into it, in the meantime, have a nice day y'all.
