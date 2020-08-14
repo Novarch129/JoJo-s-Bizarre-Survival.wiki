@@ -1,5 +1,5 @@
 # King Crimson
-![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/king_crimson.png)
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/king_crimson.png)
 ## Abilities
 King Crimson has the ability to **"skip 10 seconds of time"**, ingame this is portrayed as faithfully as possible using a combination of potion effects and rendering.
 ### Time skip
@@ -18,23 +18,24 @@ The Crimson user effect has **2 main effects** on the player,
 1. It decreases their attack damage so low that they can't attack entities, not allowing them to interfere with skipped time.
 2. Increases **fog density** preventing the rendering of objects that aren't **glowing**, mirroring the world disappearing in the anime.
 ## Epitaph
-As much as I love Epitaph, I haven't figured out a way to implement him yet, he'll definitely be ready before release.
+### Dodging
+Epitaph when used makes it's user **automatically dodge** oncoming attacks and teleport behind entities that attack him. If you've played Dragon Ball FighterZ, this effect is a lot like Ultra Instinct Goku's 6H.
 # D4C - Dirty Deeds Done Dirt Cheap
-![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/d4c.png)
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/d4c.png)
 ## Abilities
 ### Dimension hop
 Brings D4C's user **into a parallel world** that mirrors the dimension it's used in. This ability can also send entities and players within 2 blocks of D4C into these "alternate worlds". To use this ability D4C's user must be between two blocks. 
 ### Punches
 D4C's punches are potent, but nowhere near some of the other Stands in the mod, just like in the manga.
 # Gold Experience
-![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/gold_experience.png)
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/gold_experience.png)
 ## Abilities
 ### Life giver
 Gold Experience possesses the ability to **give life to non-living objects**, this ability allows the user to turn blocks into creatures and heal entities by making new body parts for them. When a living creature is hit by Gold Experience, **their consciousness goes berserk** making their mind go faster then their body, ingame this is portrayed with a variety of negative effects.
 ### Punches
 Gold Experience's punches are fairly strong given their life giver ability, but lack in actual destructive power portrayed with a **C rating** in the anime.
 # Made in Heaven
-![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/made_in_heaven.png)
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/made_in_heaven.png)
 ## Abilities
 ### Time acceleration
 Made in Heaven possesses the ability to **accelerate the passage of time** for non living creatures making days go by in an instant. Made in Heaven's user is able to harness this ability for themselves and travel and ludicrous speeds that may look like teleportation to normal entities.
@@ -45,7 +46,7 @@ Made in Heaven users can freely switch to Whitesnake and and C-Moon depending on
 ### Punches
 Made in Heaven's possesses punches faster than those of any other Stand, allowing it easily destroy any and all that get in it's way.
 # Gold Experience Requiem
-![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/gold_experience_requiem.png)
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/gold_experience_requiem.png)
 ## Abilities
 Gold Experience Requiem is undoubtedly **the strongest Stand** boasting some of the strongest abilities ever seen in a Stand. 
 ### Return to zero
@@ -59,7 +60,7 @@ A part of "return to zero", **prevents GER's enemies from reaching the truth beh
 ### Punches
 GER's punches are the strongest in the mod, being the only attack that can kill **Sheer Heart Attack**, they can even break bedrock!
 # Aerosmith
-![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/aerosmith.png)
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/aerosmith.png)
 ## Abilities
 Aerosmith is a fast, remote controlled Stand of minuscule power.
 ### Remote control
@@ -71,7 +72,7 @@ Aerosmith can shoot a block of primed TNT towards his target. The explosion is u
 ### Bullets
 Aerosmith's bullets deal minuscule damage, but they can set objects on fire and instantly detonate TNT.
 # Weather Report
-![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/weather_report.png)
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/weather_report.png)
 ## Abilities
 Weather Report is a mid-ranged, ability focused Stand relying on accumulating damage rather than strong attacks.
 ### Weather manipulation
@@ -91,7 +92,7 @@ The Oxygen poisoning effect can quickly kill even the strongest of entities, it 
 Oxygen poisoning's damage depends on a couple of factors, the exact formula can be found below,
 `(entityLivingBaseIn.getMaxHealth() / entityLivingBaseIn.getHealth() - 0.4f) * (amplifier / 5.0f)`
 # Killer Queen
-![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/killer_queen.png)
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/killer_queen.png)
 ## Abilities
 Killer Queen is a fairly slow, ability focused Stand with little punching power.
 ### First bomb
@@ -103,7 +104,7 @@ Not implemented yet, will most likely rewind time one day and teleport the user 
 ### Punches
 Killer Queen's punches are laughably week, their only real purpose is to turn entities into "bombs".
 # Crazy Diamond
-![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/crazy_diamond.png)
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/crazy_diamond.png)
 ## Abilities
 Crazy Diamond is a close range power type Stand, excelling in close range, but lacking in ranged attacks.
 ### Restoration
@@ -111,7 +112,7 @@ Crazy Diamond garners the unique ability to **restore objects to a previous stat
 ### Punches
 Crazy Diamond's punches are very strong, rivaling those of Star Platinum. In the anime this is portrayed with an **A rank**.
 # Purple Haze
-![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/purple_haze.png)
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/purple_haze.png)
 ## Abilities
 Purple Haze is very powerful Stand, capable of killing most creatures with ease.
 ### Killer virus
@@ -122,13 +123,13 @@ Purple Haze's punches are a force to be reckoned with. Odds are, if you're hit, 
 ### Haze effect
 The Haze effect damages entities rapidly, killing most entities in a few seconds. The exact formula it uses for damage is `(entityLivingBaseIn.getMaxHealth() / entityLivingBaseIn.getHealth()) * 1.25f`.
 # The Emperor
-![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/the_emperor.png)
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/the_emperor.png)
 ## Abilities
 The Emperor is a mid-range, high power Stand that can kill most entities in one hit.
 ### Gun
 The Emperor is simply a gun, it shoots bullets. The bullets deal massive damage to entities, killing Iron Golems in one hit. The Emperor's bullets are blazing fast, instantly reaching most targets.
 # Whitesnake
-![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/whitesnake.png)
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/whitesnake.png)
 ## Abilities
 Whitesnake is a mid to high range Stand with average power and a strong abilty.
 ### Disc creation
@@ -136,7 +137,7 @@ Whitesnake possesses the ability **to take a "disc" from a person's mind**. This
 ### Punches
 Whitesnake's punches are very average, they're good at destroying blocks, but they're nothing compared to those of stronger Stands.
 # C-Moon
-![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/c-moon.png)
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/c-moon.png)
 ## Abilities
 C-Moon is a fast, high power Stand with unique abilities.
 ### Gravity manipulation
@@ -148,7 +149,7 @@ C-Moon users can switch to using Whitesnake.
 ### Punches
 C-Moon's punches are very strong, boasting above average speed and power they can easily take care of most mobs.
 # The World
-![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/the_world.png)
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/the_world.png)
 ## Abilities
 The World is a high power, low range Stand that excels at punching and has one of the strongest abilities of any Stand.
 ### Time Stopping
@@ -156,7 +157,7 @@ The World possesses the ability to **stop the passage of time** for all except i
 ### Punches
 The World's punches are some of the strongest of any Stand, with their high speed and power they can kill most mobs in a few hits.
 # Star Platinum
-![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/star_platinum.png)
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/star_platinum.png)
 ## Abilities
 Star Platinum is a very high power, low range Stand with some of the strongest punches and abilities of any Stand.
 ### Time Stopping
@@ -164,7 +165,7 @@ Star Platinum possesses the ability to **stop the passage of time** for all exce
 ### Punches
 Star Platinum's punches are very strong, rivaling those of [The World](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#the-world), their speed and power is enough to kill most entities with ease.
 # Silver Chariot
-![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/silver_chariot.png)
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/silver_chariot.png)
 ## Abilities
 Silver Chariot is a high power, high speed overall powerful Stand that excels at close range combat.
 ### Armor ON/OFF
@@ -172,7 +173,7 @@ Silver Chariot possesses the ability to take off it's armor, lowering it's defen
 ### Sword
 Silver Chariot's sword deals formidable damage and knockback, and can kill even the toughest of mobs in a few swings, when Silver Chariot takes off it's armor it's sword's range is increased considerably.
 # Magician's Red
-![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/magicians_red.png)
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/magicians_red.png)
 ## Abilities
 Magician's Red is a powerful Stand that excels in mid-range combat.
 ### Crossfire Hurricane
@@ -180,7 +181,7 @@ Magician's Red possesses the ability to create a very hot flame called the **Cro
 ### Flames
 Magician's Red's normal flames, his **Crossfire Hurricane Special**, these flames are an orange-red color unlike the **Crossfire Hurricane**, they don't explode on impact but they light anything they touch on fire.
 # The Hand
-![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/the_hand.png)
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/the_hand.png)
 ## Abilities
 The Hand is a slightly slow, **very** high power Stand that has the potential to destroy anything in the right hands.
 ### Scrape
@@ -192,7 +193,7 @@ The Hand can also use it's scraping to scrape away space in front of it's master
 ### Punches
 The Hand's punches are either the strongest, or the weakest punches in-game depending on what hand The Hand uses, 50% of the time it's his left and the other 50% it's his right. The Hand's punches are remarkably strong, but are very slow and easy to dodge, thus they are usually paired with scrape pull.
 # Hierophant Green
-![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/src/main/resources/assets/jojomod/models/stands/hierophant_green.png)
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/hierophant_green.png)
 ## Abilities
 Hierophant Green is a mid to close range Stand of above average power and speed, very effective against lower range Stands.
 ### Possession
