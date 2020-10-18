@@ -1,22 +1,11 @@
 # King Crimson
 ![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/king_crimson.png)
 ## Abilities
-King Crimson has the ability to **"skip 10 seconds of time"**, ingame this is portrayed as faithfully as possible using a combination of potion effects and rendering.
+King Crimson has the ability to **"skip 10 seconds of time"**. This can make entities' actions meaningless and allow for King Crimson to perform surprise attacks and ambushes.
 ### Time skip
-Impairs the user's vision and prevents them from breaking blocks, building and attacking entities, but also makes the user invincible to oncoming damage and makes mobs ignore him.
+Creates an afterimage of the user with all of the user's equipment and even it's name while making King Crimson's user invisible. The afterimage will avoid all hostile mobs and players, all mobs that were previously targeting King Crimson's user will attack the afterimage instead. At the end of the time skip the afterimage will disappear and the user will reappear, allowing for a surprise attack.
 ### Punches
 As in the show, King Crimson's punches are devastating, dealing massive damage to anyone who dares oppose them.
-## Effects
-King Crimson has 2 main effects, the **Crimson effect** and the **Crimson user effect**, they differ in a very simple way, the Crimson effect is added to victims of King Crimson while the Crimson user effect is added to his user.
-### Crimson effect
-The Crimson effect has **3 main effects** on entities,
-1. It decreases the entities movement speed, allowing King Crimson to more easily predict their movements.
-2. It increases **the fog density** to an absurdly high value, stopping rendering of objects, essentially rendering the entity blind.
-3. It makes the entity glow like it has the glowing effect.
-### Crimson user effect
-The Crimson user effect has **2 main effects** on the player,
-1. It decreases their attack damage so low that they can't attack entities, not allowing them to interfere with skipped time.
-2. Increases **fog density** preventing the rendering of objects that aren't **glowing**, mirroring the world disappearing in the anime.
 ## Epitaph
 ### Dodging
 Epitaph when used makes it's user **automatically dodge** oncoming attacks and teleport behind entities that attack him. If you've played Dragon Ball FighterZ, this effect is a lot like Ultra Instinct Goku's 6H.
@@ -202,3 +191,11 @@ Hierophant _possesses_ the ability to **possess any entity and take control of i
 The Emerald splash is Hierophant's version of a rush attack, it's a fast, mid-range attack that deals above average damage, in-game it even renders as an emerald!
 ### Tail whip
 Hierophant's primary attack is it's "tail" (it's more of a tentacle but whatever), it's a very high range attack with average damage, it's also the way Hierophant attaches itself to entities to possess them.
+# Green Day
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/green_day.png)
+## Abilities
+Green Day is a long range ability focused Stand that can quickly demolish entities if not dealt with.
+### Mold infestation
+Green Day's main ability is to **spread mold on descending entities**, eating away at their flesh and damaging them. This ability has a very high range and does not have a time limit.
+### Punches
+Green Day's punches are very weak, another Stand user would barely be fazed if they were hit by them. Use them sparingly and only in desperate situations.
