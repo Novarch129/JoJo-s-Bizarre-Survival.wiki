@@ -35,3 +35,15 @@
 [The Hand](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#the-hand)
 
 [Hierophant Green](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#hierophant-green)
+
+[Green Day](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#green-day)
+
+[20th Century Boy](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#twentieth-century-boy)
+
+[Sticky Fingers](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#sticky-fingers)
+
+[Tusk](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#tusk)
+
+[Echoes](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#echoes)
+
+[Beach Boy](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands#beach-boy)
