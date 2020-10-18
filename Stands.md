@@ -199,3 +199,92 @@ Green Day is a long range ability focused Stand that can quickly demolish entiti
 Green Day's main ability is to **spread mold on descending entities**, eating away at their flesh and damaging them. This ability has a very high range and does not have a time limit.
 ### Punches
 Green Day's punches are very weak, another Stand user would barely be fazed if they were hit by them. Use them sparingly and only in desperate situations.
+# Twentieth Century Boy
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/20th_century_boy.png)
+# Abilities
+Twentieth Century Boy is a purely defensive Stand. It cannot punch, it can only absorb blows.
+### Absolute defense
+Makes Twentieth Century Boy and it's user **invulnerable to all damage**. Physical, burning, magic, all of it is nullified at the hands of Twentieth Century Boy. Entities or players that dare attack it's user during this time will receive damage and knockback.
+# The Grateful Dead
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/the_grateful_dead.png)
+# Abilities
+The Grateful Dead is a Stand that relies more on it's strong ability rather than it's physical strength. It can deal with mobs quickly and speed up mundane tasks.
+## Aging
+The Grateful Dead possesses the ability to **age entities at a rapid rate**, slowing down their movement and attack speed, making their attacks weaker, reducing their follow range, etc. This ability can also make crops grow *much* faster.
+# Sticky Fingers
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/sticky_fingers.png)
+## Abilities
+Sticky Fingers is an all around great Stand. It has great abilities and physical strength, it's one of the few Stands that is effective against a fellow Stand user.
+### Ground swim
+Sticky Fingers places zippers on the ground rapidly, allowing it's user to effectively "swim" through the ground. This ability lasts for 20 seconds and ejects the user out of the ground at a high speed when disabled.
+### Wall zip
+Sticky Fingers places a zipper on a wall in front of it's user and goes through it, effectively phasing through the wall.
+### Entity zip
+Puts a zipper on an entity and hides inside of it. Sticky Fingers has no control over the entities movements, it can only hide inside of it.
+### Zip punch
+Sticky Fingers unzips it's arm and punches with it, dealing massive damage while still having amazing velocity and range.
+### Punches
+Sticky Fingers' standard punches are very above average, dealing massive damage to all entities.
+# Tusk
+Tusk is a Stand that undergoes evolution through time, becoming stronger and stronger, eventually becoming one of the strongest Stands in the mod.
+## Tusk Act 1
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/tusk_act_1.png)
+### Abilities
+Tusk Act 1 is a fairly simple Stand, it's damage is above average but everything else it has is below average.
+### Nail bullets
+Tusk **spins it's user's nails and fires them out like a bullet**. This attack can be charged to deal a massive **15 damage**.
+## Tusk Act 2
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/tusk_act_2.png)
+### Abilities
+Tusk Act 2 is a more refined version of Act 1, possessing a new ability and a higher damage output.
+### Homing nails
+Tusk Act 2's **nail bullets now home in on their target**, they can also be charged further to a **maximum of 26 damage**, that's more than double the damage of a Sharpness V diamond axe.
+## Tusk Act 3
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/tusk_act_3.png)
+### Abilities
+Tusk Act 3 is a more ability oriented version of it's predecessors, it's damage is lower, but it can be used more effectively thanks to it's new ability.
+### Ground spin
+Tusk **shoots a nail bullet at the ground below itself**, sucking it and it's user into the rotation, **effectively going into the ground**.
+### Nail bullets
+Tusk Act 3's nail bullets are **weaker** than those of Act 2, dealing a **maximum of only 15 damage**.
+## Tusk Act 4
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/tusk_act_4.png)
+### Abilities
+Tusk Act 4 is widely regarded as one of the strongest Stands of all, this is because it's damage output is infinite.
+### Infinite rotation
+Using the power of a horse Tusk Act 4 can achieve an **infinite rotational force** in it's nail bullets, making them deal **up to 55 damage** and rotating the entities it hits infinitely. These bonuses are only applied when Tusk's user is riding a horse though.
+### Punches
+At act 4 Tusk has grown enough to be able to throw punches, these punches are devastating and also apply the **infinite rotation** to entities.
+# Echoes
+Echoes is another evolutional Stand, it's upgrades are less powerful than Tusk's, but are still worth getting.
+## Echoes Act 1
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/echoes_act_1.png)
+### Abilities
+Echoes Act 1 is an ability focused Stand that focuses more on status effects than burst damage.
+### Sound generation
+Echoes is able to **place sounds on entities**, making sounds repeat in their ears damaging them over time. Hitting an entity multiple times will strengthen the effect of the sounds and make them deal more damage.
+## Echoes Act 2
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/echoes_act_2.png)
+### Abilities
+Echoes Act 2 is simply a stronger version of Act 1 with more creative abilities. Unlike in Tusk, this upgrade has no drawbacks.
+### Sound effect
+Echoes is able to **generate a sound effect and place it on the ground**, entities that touch this sound effect will be effected in one of 4 ways:
+1. Explode: Creates an explosion at the sound effect,
+2. Sizzle: Burns the entity,
+3. Bouncy: Bounces the entity up into the air, and
+4. Void: Deals 5 hearts of void damage to the entity.
+## Echoes Act 3
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/echoes_act_3.png)
+### Abilities
+Echoes Act 3 is a less creative, but overall stronger Stand than it's predecessors. It excels at mid ranges and can defeat even the strongest of Stands.
+### Three Freeze
+Act 3 hits an entity, effecting it with Three Freeze. Entities under the effect of Three Freeze will **become heavier and be pulled to the ground** by gravity. This effect is stronger the closer you are to the entity under the effect.
+# Beach Boy
+![](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/images/beach_boy.png)
+## Abilities
+Beach Boy is a mid to high range, damaging Stand that is also useful outside of combat that acts as a fishing rod.
+### Hook and Line
+Beach Boy is able to act like a fishing rod, in game it has 3 modes:
+1. Fishing rod: Acts as a normal fishing rod enchanted with Lure V and Luck of the Sea V, can also fish in lava and End portals.
+2. Damage: Damages entities on reel, deals 5 hearts of damage on reel.
+3. Homing: Homes in on targets and deals damage upon reel, damage is lower than Damage mode at only 2.5 hearts. 
