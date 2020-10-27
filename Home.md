@@ -4,7 +4,7 @@ Welcome to the JoJo's Bizarre Survival wiki!
 ### What Stands will be added?
 All of them, hopefully. If it's requested enough I'll make a list of Stands that I **CAN'T** add.
 ### What Stands are being worked on right now?
-All Stands being worked on are listed in the [README.md](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/README.md), for more detail refer to the ["Add Stands" project](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/projects/1). All finished or nearly finished Stands are listed on the [Stands page](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands). I also document my progress on the [progress updates](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Progress-updates) page if you're interested.
+All Stands being worked on are listed in the [README.md](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/blob/master/README.md). All finished or nearly finished Stands are listed on the [Stands page](https://github.com/Novarch129/JoJo-s-Bizarre-Survival/wiki/Stands).
 ### Will "x" be added?
 Most likely, most Stands can be added in some way.
 ### I'm not happy with how you implemented "x", change it!
@@ -32,12 +32,3 @@ Even though the mod's source is public I **do not** plan to collaborate with **a
 I will accept art contributions in the form of textures and models. If you want to contribute a texture either make a pull request with it in the assets folder or send it to novarchbugreports@gmail.com. If you want to contribute a 3D model I would most prefer a .bbmodel from [Blockbench](https://blockbench.net/) as it's what I use, I will also accept standard .java models **if they have a screenshot attached**.
 ### Sounds
 Sounds are a fairly small thing you can contribute, to find sounds I recommend the [Jojo's Bizarre Sound Design](https://www.youtube.com/channel/UC1D64Jo93pD9pF_tfv_RYMQ/featured) channel or sound rips from [Jojo's Bizarre Adventure All Star Battle](https://mega.nz/folder/0DRQUYQL#IjeFPvzF7G6vu6gWE5RXtw), this mostly just saves a bit of time for me, as I usually have to search through YouTube videos or sound files to find one that's good enough to use. If you are submitting a Stand rush sound, please make sure it is **less than 10 seconds long**.
-### Builds
-I will accept proposals for the structure Stand arrows are going to be found in. The structure should: 
-1. have **a desert vibe**, 
-2. Look ruined,
-3. Include some redstone traps,
-4. Be mostly underground, with only the entrance above ground,
-5. And include 1 or 2 chests for the arrow to be located in.
-
-The structure should be sent as a **.nbt file**, created by using a **structure block**.
